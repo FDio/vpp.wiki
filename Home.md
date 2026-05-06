@@ -173,7 +173,7 @@ More VPP related documents:
 
 [[VPP training events|VPP-Training_Events]] (videos of VPP training events).
 
-[[Progressive Tutorial in Using VPP|VPP-Progressive_VPP_Tutorial]]
+[Progressive Tutorial in Using VPP](https://fd.io/docs/vpp/master/gettingstarted/progressivevpp/index.html)
 
 ## Use Cases
 [[Use VPP as a Router Between Namespaces|VPP-Configure_VPP_As_A_Router_Between_Namespaces]] - An example configuration of the VPP platform as a router.

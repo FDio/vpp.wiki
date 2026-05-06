@@ -9,7 +9,6 @@
     * [1.3.1 Supporting scenario 1](#supporting-scenario-1)
     * [1.3.2 Supporting Scenario 2](#supporting-scenario-2)
     * [1.3.3 Other benefits](#other-benefits)
-  * [1.4 VOM](#vom)
 
 # Restart Management (RM)
 

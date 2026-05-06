@@ -12,4 +12,4 @@ A: Hardware RSS hashing sends all traffic from a given flow to the same queue. E
 
 ### Q: Why do I see RX misses on an interface at a low data-rate?
 
-A: Check to make sure that the Linux kernel isn't scheduling other work on the same core(s) as vpp. It just won't do for vpp to take a forced 10ms vacation in the middle of packet processing. Check out the vpp autoconfiguration tool.
+A: Check to make sure that the Linux kernel isn't scheduling other work on the same core(s) as vpp. It just won't do for vpp to take a forced 10ms vacation in the middle of packet processing.

@@ -4,7 +4,7 @@
 
 2. Resend the reminder a day or two before RC2.
 
-3. [Lay down a tag](VPP-Pushing_and_Testing_a_Tag) (v18.01-rc2) on stable/1801 at HEAD.
+3. [[Lay down a tag|VPP-Pushing_and_Testing_a_Tag]] (v18.01-rc2) on stable/1801 at HEAD.
 
 4. Send an email to email and email announcing the completion of RC2. See [example email](https://lists.fd.io/g/vpp-dev/message/7861).
 

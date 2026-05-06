@@ -240,7 +240,7 @@ More VPP related documents:
 [[VPP-VOM|VPP-VOM]] - VPP Object Model
 
 ## Starter Tasks
-If you are looking for tasks to pick up as 'Starter Tasks' to start contributing, we keep a [list of those in Jira](https://jira.fd.io/issues/?filter=11008).
+If you are looking for tasks to pick up as 'Starter Tasks' to start contributing, we keep a [list of those in Github Issues](https://github.com/fdio/vpp/issues).
 
 ## Previous Release Plans
 - [[Archived Release Plans|VPP-Release_Plans_Archive]]

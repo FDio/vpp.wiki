@@ -4,7 +4,7 @@
 
 [[How To Use The debug CLI To Configure Routing and Switching with TAP and vEth|VPP-Tutorial_Routing_and_Switching]]
 
-[[How To Optimize Performance (System Tuning)|VPP-How_To_Optimize_Performance_%2528System_Tuning%2529]]
+[[How To Optimize Performance (System Tuning)|VPP-How_To_Optimize_Performance_%28System_Tuning%29]]
 
 [[How to set up a TRex traffic generator|VPP-QuickTrexSetup]]
 

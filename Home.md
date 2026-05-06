@@ -221,8 +221,6 @@ More VPP related documents:
 
 - [[Formal Release|VPP-CommitterTasks/CutRelease]]
 
-- [[Point Release (post Formal Release)|VPP-CommitterTasks/CutPointRelease]]
-
 ### Miscellaneous
 - [[Pushing and Testing a Tag|VPP-Pushing_and_Testing_a_Tag]]
 

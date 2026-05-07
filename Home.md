@@ -116,8 +116,6 @@ More VPP related documents:
 
 [Reporting Bugs](https://fd.io/docs/vpp/master/contributing/reportingissues/index.html) - Explains how to report a bug, specifically: how to gather the required information
 
-[[Python Version Policy|VPP-PythonVersionPolicy]] - Explains the selection and support of Python in use for many of the development tools.
-
 ## Dive Deeper
 [[The VPP API|VPP-The_VPP_API]] - design and implementation of the VPP API
 
@@ -230,8 +228,6 @@ More VPP related documents:
 [[Security Groups|VPP-SecurityGroups]] - ACLs, Security Groups, Group Based Policy
 
 [[VPP-IPFIX|VPP-IPFIX]] - IP Flow Information Export
-
-[[VPP-AArch64|VPP-AArch64]] - VPP on ARM64
 
 [[VPP-DHCPv6|VPP-DHCPv6]] - DHCPv6
 

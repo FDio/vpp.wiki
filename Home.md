@@ -95,20 +95,20 @@
 ## VPP Documentation
 VPP is the core technology behind the FD.io Project. The best place to learn how VPP fits in to the larger FD.io project is the [FD.io Main Site](https://fd.io).
 
-The [VPP User Documents](https://fd.io/docs/vpp/master) is the most complete and up to date description of VPP. To get started as a user of VPP look at the **Getting Started **section. For developer guidance, look at the **Developer Documentation **section. To contribute to the user documents look at the **Contributing **section.
+The [VPP User Documents](https://fd.io/docs/vpp/master) is the most complete and up to date description of VPP. To get started as a user of VPP look at the [Getting Started](https://fd.io/docs/vpp/master/gettingstarted/installing/index.html) section. For developer guidance, look at the [Developer Documentation](https://fd.io/docs/vpp/master/developer/build-run-debug/index.html) section. To contribute to the user documents look at the **Contributing **section.
 
 More VPP related documents:
 
-- CSIT Test Reports: [by VPP version](https://fd.io/documentation/csit)
+- [CSIT Test Reports](https://csit.fd.io/cdocs/release_notes/current/)
 
 - [VPP design and implementation overview (Powerpoint)](images/d/d6/Fd.io_vpp_overview_29.03.17.pptx)
 
 - [Code Contribution Metrics](https://github.com/FDio/vpp/pulse)
 
 ## Getting started with VPP development
-[[Installing VPP binaries from packages|VPP-Installing_VPP_binaries_from_packages]] - using APT/YUM to install VPP
+[Installing VPP binaries from packages](https://fd.io/docs/vpp/master/gettingstarted/installing/index.html#installing-on-ubuntu-debian-os-distros) - using APT to install VPP [[(old wiki version)|VPP-Installing_VPP_binaries_from_packages]]
 
-[[Pulling, Building, Hacking, and Pushing VPP Code|VPP-Pulling,_Building,_Running,_Hacking_and_Pushing_VPP_Code]] - Explains how to get up and going with the vpp code base.
+[Pulling, Building, Hacking, and Pushing VPP Code](VPP-Pulling,_Building,_Running,_Hacking_and_Pushing_VPP_Code) - Explains how to get up and going with the vpp code base.
 
 [[Building and Installing A VPP Package|VPP-Build,_install,_and_test_images]] - Explains how to build, install and test a VPP package
 

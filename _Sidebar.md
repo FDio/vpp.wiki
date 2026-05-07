@@ -1,7 +1,6 @@
 # VPP Wiki
 [[Home]]
 
-- [[VPP-AArch64]]
 - [[VPP-ABF]]
 - [[VPP API Concepts|VPP-API_Concepts]]
 - [[VPP API Versioning|VPP-API_Versioning]]

@@ -103,7 +103,7 @@ More VPP related documents:
 
 - [VPP design and implementation overview (Powerpoint)](images/d/d6/Fd.io_vpp_overview_29.03.17.pptx)
 
-- [Code Contribution Metrics](http://stackalytics.com/?release=all&project_type=fdio-group&metric=commits&module=vpp)
+- [Code Contribution Metrics](https://github.com/FDio/vpp/pulse)
 
 ## Getting started with VPP development
 [[Installing VPP binaries from packages|VPP-Installing_VPP_binaries_from_packages]] - using APT/YUM to install VPP

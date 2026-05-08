@@ -1,6 +1,6 @@
 ## DEPRECATION NOTICE
 
-This page is no longer maintained. Please see the [[VPP Build System Documentation](https://fd.io/docs/vpp/master/gettingstarted/developers/buildsystem/index.html)]
+This page is no longer maintained. Please see the [[VPP Build System Documentation](https://fd.io/docs/vpp/master/developer/corearchitecture/buildsystem/index.html)]
 
 ## Introduction
 

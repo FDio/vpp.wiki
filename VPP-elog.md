@@ -135,6 +135,4 @@ static u32 elog_id_for_string (my_main_t * m, u8 *string)
      }
 ```
 
-[[Dbarach|User:Dbarach]] ([[talk|index.php]]) 17:13, 29 February 2016 (UTC)
-
 [Dave Barach's slides at FD.io DevBoot April 2016 San Jose](https://docs.google.com/presentation/d/1C_1zM5Z3sTibOj1e2pe_YDbiMCytwZspK541fPElyWM)

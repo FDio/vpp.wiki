@@ -39,7 +39,7 @@ Click on your name in the upper right hand corner:
 
 Select 'Settings'
 
-[![Gerrit Settings Screen](Images-Folder/570px-Gerrit_-_Settings jpg)](Images-Folder/570px-Gerrit_-_Settings jpg)
+[![Gerrit Settings Screen](Images-Folder/570px-Gerrit_-_Settings.jpg)](Images-Folder/570px-Gerrit_-_Settings.jpg)
 
 ### Set ssh key
 [Instructions for getting git and generating an ssh key on Windows](https://help.github.com/articles/generating-ssh-keys/#platform-windows)

@@ -79,8 +79,6 @@
 
 [[VPP - Working Environments|VPP_Working_Environments]] - Environments/distributions, etc... that VPP builds/run on.
 
-[[Feature Summary|VPP-Features]] - A list of features included in VPP
-
 ## Get Involved
 - [[VPP Meeting|VPP-Meeting]]
 - [Join the VPP Mailing List](https://lists.fd.io/mailman/listinfo/vpp-dev)

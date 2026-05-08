@@ -50,7 +50,7 @@ When the 'Settings' screen comes up select 'SSH Settings' in the left hand nav (
 
 Fill in your ssh public key (there are lots of helpful instructions on this screen for generating a key if you need it, and where to find your public key):
 
-[![Gerrit Set_ssh_key Screen](Images-Folder/570px-Gerrit_-_Set_ssh_key jpg)](Images-Folder/570px-Gerrit_-_Set_ssh_key jpg)
+[![Gerrit Set_ssh_key Screen](Images-Folder/570px-Gerrit_-_Set_ssh_key.jpg)](Images-Folder/570px-Gerrit_-_Set_ssh_key.jpg)
 
 Once you've filled it out it should look something like this:
 
@@ -61,4 +61,4 @@ And once you've submitted it it should look something like this:
 [![Gerrit SSH_key_-_complete Screen](Images-Folder/570px-Gerrit_-_SSH_key_-_complete.jpg)](Images-Folder/570px-Gerrit_-_SSH_key_-_complete.jpg)
 
 ### Accessing gerrit.fd.io from within DMZ machine
-[Accessing public repo from within DMZ machine](https://wiki.fd.io/view/DEV/Chaining_Git_Over_SSH)
+[[Accessing public repo from within DMZ machine|DEV-Chaining_Git_Over_SSH]]

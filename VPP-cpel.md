@@ -157,4 +157,3 @@ struct event_entry {
 
 The event\_entry format is identical to the format understood by our current generation reporting and visualization tools. In cooperation with reporting and visualization tools, string table references allow (track, event\_code, event\_datum) tuples to specify three arbitrary data, of arbitrary size.
 
-[[Dbarach|User:Dbarach]] ([[talk|index.php]]) 18:10, 12 February 2016 (UTC)

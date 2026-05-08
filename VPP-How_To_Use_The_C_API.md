@@ -41,25 +41,28 @@ the C application developer. Here is a quick overview of the libraries:
 * vlibmemory
 * vlibsocket
 
-  :   Collectively, the bulk of the VPP C-function API calls.
+  Collectively, the bulk of the VPP C-function API calls.
 
 * vpp
 
-  :   VPP messaging API proper.
+  VPP messaging API proper.
 
 * vppinfra
 
-  :   Some basic infrastructure pieces. Vectors, hash, bitops, etc.
+  Some basic infrastructure pieces. Vectors, hash, bitops, etc.
 
 * vpp\_plugins
 
 * dpdk
 
-  :   The Data-plane development kit. The primary purpose is two-fold:
-      * First, to receive networking packets from an interface and place them in a convenient, vector in memory.
-      * Second, to take network packets from an in-memory vector and send them out on an interface. This library, though built as part of VPP, has its own project and development here: FIXME: DPDK URL ref.
+  The Data-plane development kit. The primary purpose is two-fold:
 
-* jvpp-common
+  * First, to receive networking packets from an interface and place them in a convenient, vector in memory.
+
+  * Second, to take network packets from an in-memory vector and send them out on an interface.
+
+  This library, though built as part of VPP, has its own project and development [here](https://dpdk.org).
+
 * pneum
 * svm
 * vat

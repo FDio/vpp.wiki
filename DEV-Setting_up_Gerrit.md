@@ -50,7 +50,7 @@ When the 'Settings' screen comes up select 'SSH Settings' in the left hand nav (
 
 Fill in your ssh public key (there are lots of helpful instructions on this screen for generating a key if you need it, and where to find your public key):
 
-[![Gerrit Set_ssh_key Screen](Images-Folder/570px-Gerrit_-_Set_ssh_key.jpg)](Images-Folder/570px-Gerrit_-_Set_ssh_key.jpg)
+[![Gerrit Set_ssh_key Screen](Images-Folder/570px-Gerrit_-_Set_SSH_key.jpg)](Images-Folder/570px-Gerrit_-_Set_SSH_key.jpg)
 
 Once you've filled it out it should look something like this:
 

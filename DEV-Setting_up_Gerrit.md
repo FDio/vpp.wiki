@@ -10,13 +10,8 @@
 </ul>
 </div>
 
-<table class="page-title-banner" role="presentation">
-  <tr>
-    <td><a href="https://lf-networking.atlassian.net/wiki/spaces/FDio/overview?homepageId=908887007"><img src="fd.io-logo.png" alt="FD.io" height="96" /></a></td>
-    <td><h1>VPP</h1></td>
-  </tr>
-</table>
 <hr />
+
 ## Introducing Gerrit
 [Gerrit](https://gerrit-review.googlesource.com/Documentation/) is the code review mechanism.
 All code pushed is first verified and reviewed before it is merged.

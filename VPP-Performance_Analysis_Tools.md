@@ -13,4 +13,3 @@ We also use these tools on a regular basis:
 
 * How to use  [[perf top|VPP-perftop]] for vpp data-plane tuning
 
-[[Dbarach|User:Dbarach]] ([[talk|index.php]]) 13:17, 15 March 2018 (UTC)

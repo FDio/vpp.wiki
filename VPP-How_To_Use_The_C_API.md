@@ -63,7 +63,7 @@ the C application developer. Here is a quick overview of the libraries:
 
   This library, though built as part of VPP, has its own project and development [here](https://dpdk.org).
 
-* pneum
+* libvppapiclient
 * svm
 * vat
 * vnet

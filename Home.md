@@ -48,7 +48,7 @@
 </ul>
 <p><b>Repository:</b> git clone <a rel="nofollow" class="external free" href="https://gerrit.fd.io/r/vpp">https://gerrit.fd.io/r/vpp</a> <br />
 <b>Mailing List:</b> <a rel="nofollow" class="external text" href="https://lists.fd.io/mailman/listinfo/vpp-dev"><span class="__cf_email__">[email protected]</span></a> <br />
-<b>Jenkins:</b> <a rel="nofollow" class="external text" href="https://jenkins.fd.io/vpp/">jenkins silo</a> <br />
+<b>GitHub Actions:</b> <a rel="nofollow" class="external text" href="https://github.com/fdio/vpp/actions">All Workflows</a> <br />
 <b>Gerrit Patches:</b> <a rel="nofollow" class="external text" href="https://gerrit.fd.io/r/#/q/project:vpp">code patches/reviews</a> <br />
 <b>Bugs:</b> <a rel="nofollow" class="external text" href="https://jira.fd.io/projects/VPP">VPP bugs</a> <br />
 </p>

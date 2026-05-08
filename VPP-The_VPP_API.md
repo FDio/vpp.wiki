@@ -12,4 +12,4 @@
 
 [[Python Language Binding|VPP-Python_API]]
 
-[[*VPP Object Model (in C++) deprecated in VPP 21.01*|VPP-VOM]]
+VPP Object Model (in C++) deprecated in VPP 21.01

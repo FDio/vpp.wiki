@@ -70,7 +70,7 @@ There may be existing patches from others waiting to be merged on master - then 
 
     d. Update the  [[Installing VPP Binaries from Packages|VPP-Installing_VPP_binaries_from_packages]] Wiki page with instructions for the new branch, and test that you can install packages from packagecloud.io
 
-    e. Create a [gerrit change](https://gerrit.fd.io/r/c/vpp/+/45868) that updates the "VPP stable release Branch Repo" section to reference this release when installing the latest stable branch vpp image from packagecloud.io.
+    e. Create a [gerrit change](https://gerrit.fd.io/r/c/vpp/+/45868) that updates the "VPP stable release Branch Repo" section to reference this release when installing the latest stable branch vpp image from packagecloud.io.  Note: this has the intended side effect of generating the first set of docs for the next release when it is merged (based on the new RC0 tag on the master branch).
 
 11. Send the all-clear message. [Example](https://lists.fd.io/g/vpp-dev/message/7811).
 

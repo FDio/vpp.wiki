@@ -70,6 +70,8 @@ There may be existing patches from others waiting to be merged on master - then 
 
     d. Update the  [[Installing VPP Binaries from Packages|VPP-Installing_VPP_binaries_from_packages]] Wiki page with instructions for the new branch, and test that you can install packages from packagecloud.io
 
+    e. Create a [gerrit change](https://gerrit.fd.io/r/c/vpp/+/45868) that updates the "VPP stable release Branch Repo" section to reference this release when installing the latest stable branch vpp image from packagecloud.io.
+
 11. Send the all-clear message. [Example](https://lists.fd.io/g/vpp-dev/message/7811).
 
 Amend as necessary with any caveats; for example the 1804 RC1 milestone opened master and stable on different days while minor issues were resolved.

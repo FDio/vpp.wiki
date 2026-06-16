@@ -87,7 +87,7 @@ Make sure you have [[registered your ssh key with gerrit|DEV/Setting_up_Gerrit]]
 Type the following git command (replacing USERNAME with your [Linux Foundation](https://identity.linuxfoundation.org) username):
 
 ```
-git clone ssh://[email protected]:29418/vpp.git
+git clone ssh://USERNAME@gerrit.fd.io:29418/vpp.git
 ```
 
 ## Pulling code via authenticated https
@@ -102,7 +102,7 @@ git clone https://USERNAME:gerrit.fd.io/r/a/vpp
 Again, replace USERNAME with your [Linux Foundation](https://identity.linuxfoundation.org) username. APITOKEN is a Gerrit feature; In among your user settings there is a section entitled "[HTTP Password](https://gerrit.fd.io/r/#/settings/http-password)". This page will allow you to generate a token that you can use in place of your password. If you do not wish to embed the token in the URL, then this method
 
 ```
-git clone https://[email protected]/r/a/vpp
+git clone https://USERNAME:APITOKEN@gerrit.fd.io/r/a/vpp
 ```
 
 will prompt you for a password; if you have generated a token then use it here though understand that you'll have to enter it every time you use this method.
@@ -289,14 +289,14 @@ Clone your git repository, and in the root directory enter the following:
 ```
 git review -s
 git config user.name "Firstname Lastname"
-git config user.email [email protected]
+git config user.email your_email@some.domain
 ```
 
 This will set up your connection to Gerrit as well as your commit author and email. You can also pass the "--global" option if you want this to apply system wide rather then to the repo. For example:
 
 ```
 git config --global user.name "Firstname Lastname"
-git config --global user.email [email protected]
+git config --global user.email your_email@some.domain
 ```
 
 ### Recommended Local Topic Branch Structure

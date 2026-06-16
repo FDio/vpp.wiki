@@ -188,7 +188,7 @@ The above procedure most probably will not work with Gerrit, with the following 
 ```
 ubuntu@vpp-dev:~/vpp$ git push origin :refs/tags/v20.09
 Username for 'https://gerrit.fd.io': ayourtch
-Password for 'https://[email protected]': 
+Password for 'https://ayourtch@gerrit.fd.io'/:
 remote: error: branch refs/tags/v20.09:
 remote: You need 'Delete Reference' rights or 'Push' rights with the 
 remote: 'Force Push' flag set to delete references.

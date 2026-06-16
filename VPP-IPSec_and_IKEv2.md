@@ -715,13 +715,13 @@ The following example command shows the configuration sequence to set a IKEv2 pr
 CLI commands
 
 ```
-ikev2 profile set profile1 id local rfc822 [email protected]
+ikev2 profile set profile1 id local rfc822 vpp@vvp.home
 ```
 
 VAT commands
 
 ```
-ikev2_profile_set_id name profile2 id_type rfc822 id_data [email protected] local
+ikev2_profile_set_id name profile2 id_type rfc822 id_data vpp@vvp.home local
 ```
 
 #### Traffic Selector
@@ -841,11 +841,11 @@ conn net-net
         right=192.168.4.2
         rightsubnet=192.168.5.0/24
         rightauth=psk
-        [email protected]
+        rightid=@vpp.home
         left=192.168.4.1
         leftsubnet=192.168.3.0/24
         leftauth=psk
-        [email protected]
+        leftid=@roadwarrior.vpn.example.com
         auto=start
 ```
 
@@ -1380,11 +1380,11 @@ conn net-net
         right=192.168.100.3
         rightsubnet=192.168.124.0/24
         rightauth=psk
-        [email protected]
+        rightid=@vpp.home
         left=192.168.100.2
         leftsubnet=192.168.125.0/24
         leftauth=psk
-        [email protected]
+        leftid=@roadwarrior.vpn.example.com
         auto=start
 ```
 

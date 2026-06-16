@@ -16,7 +16,7 @@ In this setup we use 2 different namespaces called vpp1 and vpp2 and two sample 
 Download the sources from the upstream repository using following command:
 
 ```
-  git clone [email protected]:vpp-dev/netmap.git       OR      https://github.com/vpp-dev/netmap/archive/master.zip
+  git clone git@github.com:vpp-dev/netmap.git       OR      https://github.com/vpp-dev/netmap/archive/master.zip
 ```
 
 Enter LINUX directory and configure netmap.
@@ -51,7 +51,7 @@ We assume that you are already running vpp. If it is not the case, please follow
 Download the sources using following command:
 
 ```
-  git clone [email protected]:vpp-dev/mtcp.git     OR    https://github.com/vpp-dev/mtcp/archive/master.zip
+  git clone git@github.com:vpp-dev/mtcp.git     OR    https://github.com/vpp-dev/mtcp/archive/master.zip
 ```
 
 Enter mtcp root directory and configure mtcp. To compile for netmap module:

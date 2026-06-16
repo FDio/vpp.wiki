@@ -98,7 +98,7 @@ cd $HOME/source/vpp
 c. Type the following git command (replacing USERNAME with your [Linux Foundation](https://identity.linuxfoundation.org) username):
 
 ```
-git clone ssh://[email protected]:29418/vpp.git
+git clone ssh://USERNAME@gerrit.fd.io:29418/vpp.git
 ```
 
 ## Using https

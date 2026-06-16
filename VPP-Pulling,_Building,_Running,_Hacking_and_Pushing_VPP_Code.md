@@ -42,10 +42,9 @@
       * [6.1.4.4 Retrieving a gerrit patch to review it](#retrieving-a-gerrit-patch-to-review-it)
       * [6.1.4.5 Revising a gerrit patch](#revising-a-gerrit-patch)
 * [7 Gerrit won't rebase my patch, now what?](#gerrit-wont-rebase-my-patch-now-what)
-* [8 Jenkins build issues that are not code related?](#jenkins-build-issues-that-are-not-code-related)
-  * [8.1 Try OpenStack jenkins builder](#try-openstack-jenkins-builder)
-  * [8.2 Try Try Again](#try-try-again)
-  * [8.3 Open an Infra trouble ticket](#open-an-infra-trouble-ticket)
+* [8 Build issues that are not code related?](#build-issues-that-are-not-code-related)
+  * [8.1 Try Try Again](#try-try-again)
+  * [8.2 Open an Infra trouble ticket](#open-an-infra-trouble-ticket)
 * [9 Random Hints and Kinks for KVM usage](#random-hints-and-kinks-for-kvm-usage)
 
 # Intro
@@ -97,7 +96,7 @@ If you are on a network that blocks port 29418 then you may be able to use authe
 The invocation for this would look like:
 
 ```
-git clone https://USERNAME:[email protected]/r/a/vpp
+git clone https://USERNAME:gerrit.fd.io/r/a/vpp
 ```
 
 Again, replace USERNAME with your [Linux Foundation](https://identity.linuxfoundation.org) username. APITOKEN is a Gerrit feature; In among your user settings there is a section entitled "[HTTP Password](https://gerrit.fd.io/r/#/settings/http-password)". This page will allow you to generate a token that you can use in place of your password. If you do not wish to embed the token in the URL, then this method
@@ -431,24 +430,20 @@ while (conflicts)
 git review
 ```
 
-# Jenkins build issues that are not code related?
+# Build issues that are not code related?
 
-### Try OpenStack jenkins builder
-
-Add the word os-check or os-verify as a gerrit comment on verify jobs.
-
-Add the word os-merge as a gerrit comment on merge jobs.
+Send an email to vpp-dev@lists.fd.io with links to the failing GHA workflow
 
 ### Try Try Again
 
-Add the word recheck as a gerrit comment.
+Add the word 'recheck' as a gerrit comment.
 
 If your sure the problem is container build related you can direct email to email
 
 ### Open an Infra trouble ticket
 
 Follow
-<https://wiki.fd.io/view/Getting_LF_IT_Help_for_FD.IO>
+<https://jira.linuxfoundation.org/plugins/servlet/theme/portal/2/create/37>
 
 Explain the problem your having and what you have tried.
 

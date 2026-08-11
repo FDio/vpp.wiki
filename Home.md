@@ -11,7 +11,7 @@
 </td></tr>
 <tr>
 <td>
-<p><b>Project Lead:</b> Damjan Marion<br />
+<p><b>Project Technical Leader:</b> Damjan Marion<br />
 <b>Committers:</b><br />
 </p>
 <ul>

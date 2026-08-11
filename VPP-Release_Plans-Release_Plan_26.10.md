@@ -8,7 +8,7 @@
 
 ## Introduction
 
-This page tracks release information for 26.06
+This page tracks release information for 26.10
 
 ## Release Deliverables
 
@@ -24,7 +24,7 @@ The milestones' start time will be at **12:00 UTC** on the day of the milestone.
 | --- | --- | --- |
 | RC1 | 2026-09-23 | Code complete, pull first release throttle branch, only bug fixes accepted on throttle train. After pull: main branch reopens for new feature / risky commits. First artifacts posted. |
 | RC2 | 2026-10-14 (RC1+21) | Second artifacts posted. |
-| Formal Release | 2026-10-28 (RC2+14) | 26.06 release artifacts available. |
+| Formal Release | 2026-10-28 (RC2+14) | 26.10 release artifacts available. |
 
 *NOTE: Dates chosen based on:*
 

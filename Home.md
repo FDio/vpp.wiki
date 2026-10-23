@@ -209,8 +209,6 @@ More VPP related documents:
 ### Release Milestones
 - [[Release Plan|VPP-CommitterTasks/ReleasePlan]]
 
-- [[F0: API Freeze|VPP-CommitterTasks/ApiFreeze]]
-
 - [[RC1: Pulling a Throttle Branch|VPP-CommitterTasks/PullThrottleBranch]]
 
 - [[RC2: Final Release Candidate|VPP-CommitterTasks/FinalReleaseCandidate]]

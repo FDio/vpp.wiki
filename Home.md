@@ -82,7 +82,7 @@
 ## Get Involved
 - [[VPP Meeting|VPP-Meeting]]
 - [Join the VPP Mailing List](https://lists.fd.io/mailman/listinfo/vpp-dev)
-- [[26.10 Release Plan|VPP-Release_Plans-Release_Plan_26.10]]
+- [[27.02 Release Plan|VPP-Release_Plans-Release_Plan_27.02]]
 - [Committer subject matter expert list - who should I add as a reviewer to review my patch?](https://github.com/FDio/vpp/blob/master/MAINTAINERS)
 - [[Working with Throttle Branches|VPP-Working_with_the_16.06_Throttle_Branch]]
 - [[Getting the Current Release|VPP-Installing_VPP_binaries_from_packages]]

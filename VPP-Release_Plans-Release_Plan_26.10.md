@@ -3,7 +3,7 @@
 * [1 Introduction](#introduction)
 * [2 Release Deliverables](#release-deliverables)
 * [3 Release Milestones](#release-milestones)
-* [4 Once we've pulled the 26.10 release throttle](#once-weve-pulled-the-26-release-throttle)
+* [4 Once we've pulled the 26.10 release throttle](#once-weve-pulled-the-2610-release-throttle)
 * [5 Expected Dependencies on Other Projects](#expected-dependencies-on-other-projects)
 
 ## Introduction

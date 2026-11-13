@@ -23,10 +23,6 @@
 </li>
 <li> Mohammed Hawari
 </li>
-<li> John Lo
-</li>
-<li> Chris Luke
-</li>
 <li> Damjan Marion
 </li>
 <li> Neale Ranns
@@ -35,15 +31,21 @@
 </li>
 <li> Ole Trøan
 </li>
-<li> Paul Vinciguerra
-</li>
 <li> Dave Wallace
-</li>
-<li> Ed Warnicke
 </li>
 <li> Andrew Yourtchenko
 </li>
-<li> Fan Zhang <br />
+<li> Fan Zhang
+</li>
+<li> Matus Fabian
+</li>
+<li> Yoann Desmouceaux
+</li>
+</ul>
+<b>Committers Emeritus:</b><br />
+</p>
+<ul>
+<li> Ed Warnicke
 </li>
 </ul>
 <p><b>Repository:</b> git clone <a rel="nofollow" class="external free" href="https://gerrit.fd.io/r/vpp">https://gerrit.fd.io/r/vpp</a> <br />
